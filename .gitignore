@@ -1,0 +1,16 @@
+node_modules/
+.vercel/
+.output/
+.tanstack/
+.grok/
+dist/
+tmp/
+pgdata/
+*.db
+*.db-*
+.env
+.env.*
+*.log
+.DS_Store
+.vercel
+.env*

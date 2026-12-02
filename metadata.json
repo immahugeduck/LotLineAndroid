@@ -1,0 +1,6 @@
+{
+  "name": "LotLines",
+  "description": "Native Android floor-plan studio: draw walls, doors, and windows on a 1 ft grid, orbit and walk in 3D, export blueprints and CAD/3D files, and design with Arch AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
